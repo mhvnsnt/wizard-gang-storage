@@ -1,0 +1,2225 @@
+[
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_REST_R.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_REST_L.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_OPEN_R.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_OPEN_L.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_WAVE_R.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_WAVE_L.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_FIST_R.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_FIST_L.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_POINT_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_POINT_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_GRAB_R.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_GRAB_L.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_THUMBS_UP_R.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_THUMBS_UP_L.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_PEACE_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_PEACE_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_FINGER_GUN_R.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_FINGER_GUN_L.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_PINCH_R.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/hands-gloves/WG_ASHES_FRONT_GLOVE_PINCH_L.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/robe/WG_ASHES_FRONT_ROBE_FRONT.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/robe/WG_ASHES_FRONT_ROBE_BACK.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/robe/WG_ASHES_FRONT_SLEEVE_R.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/robe/WG_ASHES_FRONT_SLEEVE_L.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/feet/WG_ASHES_FRONT_SHOE_R.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/feet/WG_ASHES_FRONT_SHOE_L.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "ashes/feet/WG_ASHES_FRONT_SHOE_PAIR.png",
+  "size": [
+   624,
+   190
+  ],
+  "fill": 0.47,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_REST_R.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_REST_L.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_OPEN_R.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_OPEN_L.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_WAVE_R.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_WAVE_L.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_FIST_R.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_FIST_L.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_POINT_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_POINT_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_GRAB_R.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_GRAB_L.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_THUMBS_UP_R.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_THUMBS_UP_L.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_PEACE_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_PEACE_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_FINGER_GUN_R.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_FINGER_GUN_L.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_PINCH_R.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/hands-gloves/WG_CIPHER_FRONT_GLOVE_PINCH_L.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/robe/WG_CIPHER_FRONT_ROBE_FRONT.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/robe/WG_CIPHER_FRONT_ROBE_BACK.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/robe/WG_CIPHER_FRONT_SLEEVE_R.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/robe/WG_CIPHER_FRONT_SLEEVE_L.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/feet/WG_CIPHER_FRONT_SHOE_R.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/feet/WG_CIPHER_FRONT_SHOE_L.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "cipher/feet/WG_CIPHER_FRONT_SHOE_PAIR.png",
+  "size": [
+   624,
+   190
+  ],
+  "fill": 0.47,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_REST_R.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_REST_L.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_OPEN_R.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_OPEN_L.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_WAVE_R.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_WAVE_L.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_FIST_R.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_FIST_L.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_POINT_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_POINT_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_GRAB_R.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_GRAB_L.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_THUMBS_UP_R.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_THUMBS_UP_L.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_PEACE_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_PEACE_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_FINGER_GUN_R.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_FINGER_GUN_L.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_PINCH_R.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/hands-gloves/WG_ECHO_FRONT_GLOVE_PINCH_L.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/robe/WG_ECHO_FRONT_ROBE_FRONT.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/robe/WG_ECHO_FRONT_ROBE_BACK.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/robe/WG_ECHO_FRONT_SLEEVE_R.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/robe/WG_ECHO_FRONT_SLEEVE_L.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/feet/WG_ECHO_FRONT_SHOE_R.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/feet/WG_ECHO_FRONT_SHOE_L.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "echo/feet/WG_ECHO_FRONT_SHOE_PAIR.png",
+  "size": [
+   624,
+   190
+  ],
+  "fill": 0.47,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_REST_R.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_REST_L.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_OPEN_R.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_OPEN_L.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_WAVE_R.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_WAVE_L.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_FIST_R.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_FIST_L.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_POINT_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_POINT_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_GRAB_R.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_GRAB_L.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_THUMBS_UP_R.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_THUMBS_UP_L.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_PEACE_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_PEACE_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_FINGER_GUN_R.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_FINGER_GUN_L.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_PINCH_R.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/hands-gloves/WG_HOLLOW_FRONT_GLOVE_PINCH_L.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/robe/WG_HOLLOW_FRONT_ROBE_FRONT.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/robe/WG_HOLLOW_FRONT_ROBE_BACK.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/robe/WG_HOLLOW_FRONT_SLEEVE_R.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/robe/WG_HOLLOW_FRONT_SLEEVE_L.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/feet/WG_HOLLOW_FRONT_SHOE_R.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/feet/WG_HOLLOW_FRONT_SHOE_L.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "hollow/feet/WG_HOLLOW_FRONT_SHOE_PAIR.png",
+  "size": [
+   624,
+   190
+  ],
+  "fill": 0.47,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_REST_R.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_REST_L.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_OPEN_R.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_OPEN_L.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_WAVE_R.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_WAVE_L.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_FIST_R.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_FIST_L.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_POINT_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_POINT_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_GRAB_R.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_GRAB_L.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_THUMBS_UP_R.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_THUMBS_UP_L.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_PEACE_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_PEACE_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_FINGER_GUN_R.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_FINGER_GUN_L.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_PINCH_R.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/hands-gloves/WG_KIKO_FRONT_GLOVE_PINCH_L.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/robe/WG_KIKO_FRONT_ROBE_FRONT.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/robe/WG_KIKO_FRONT_ROBE_BACK.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/robe/WG_KIKO_FRONT_SLEEVE_R.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/robe/WG_KIKO_FRONT_SLEEVE_L.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/feet/WG_KIKO_FRONT_SHOE_R.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/feet/WG_KIKO_FRONT_SHOE_L.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "kiko/feet/WG_KIKO_FRONT_SHOE_PAIR.png",
+  "size": [
+   624,
+   190
+  ],
+  "fill": 0.47,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_REST_R.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_REST_L.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_OPEN_R.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_OPEN_L.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_WAVE_R.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_WAVE_L.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_FIST_R.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_FIST_L.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_POINT_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_POINT_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_GRAB_R.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_GRAB_L.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_THUMBS_UP_R.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_THUMBS_UP_L.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_PEACE_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_PEACE_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_FINGER_GUN_R.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_FINGER_GUN_L.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_PINCH_R.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hands-gloves/WG_ONYX_FRONT_GLOVE_PINCH_L.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/robe/WG_ONYX_FRONT_ROBE_FRONT.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/robe/WG_ONYX_FRONT_ROBE_BACK.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/robe/WG_ONYX_FRONT_SLEEVE_R.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/robe/WG_ONYX_FRONT_SLEEVE_L.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/feet/WG_ONYX_FRONT_SHOE_R.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/feet/WG_ONYX_FRONT_SHOE_L.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/feet/WG_ONYX_FRONT_SHOE_PAIR.png",
+  "size": [
+   624,
+   190
+  ],
+  "fill": 0.47,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_REST_R.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_REST_L.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_OPEN_R.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_OPEN_L.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_WAVE_R.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_WAVE_L.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_FIST_R.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_FIST_L.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_POINT_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_POINT_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_GRAB_R.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_GRAB_L.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_THUMBS_UP_R.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_THUMBS_UP_L.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_PEACE_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_PEACE_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_FINGER_GUN_R.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_FINGER_GUN_L.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_PINCH_R.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/hands-gloves/WG_SOMBRA_FRONT_GLOVE_PINCH_L.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/robe/WG_SOMBRA_FRONT_ROBE_FRONT.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/robe/WG_SOMBRA_FRONT_ROBE_BACK.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/robe/WG_SOMBRA_FRONT_SLEEVE_R.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/robe/WG_SOMBRA_FRONT_SLEEVE_L.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/feet/WG_SOMBRA_FRONT_SHOE_R.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/feet/WG_SOMBRA_FRONT_SHOE_L.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "sombra/feet/WG_SOMBRA_FRONT_SHOE_PAIR.png",
+  "size": [
+   624,
+   190
+  ],
+  "fill": 0.47,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_REST_R.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_REST_L.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_OPEN_R.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_OPEN_L.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_WAVE_R.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_WAVE_L.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_FIST_R.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_FIST_L.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_POINT_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_POINT_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_GRAB_R.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_GRAB_L.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_THUMBS_UP_R.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_THUMBS_UP_L.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_PEACE_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_PEACE_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_FINGER_GUN_R.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_FINGER_GUN_L.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_PINCH_R.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/hands-gloves/WG_STATIC_FRONT_GLOVE_PINCH_L.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/robe/WG_STATIC_FRONT_ROBE_FRONT.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/robe/WG_STATIC_FRONT_ROBE_BACK.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/robe/WG_STATIC_FRONT_SLEEVE_R.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/robe/WG_STATIC_FRONT_SLEEVE_L.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/feet/WG_STATIC_FRONT_SHOE_R.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/feet/WG_STATIC_FRONT_SHOE_L.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "static/feet/WG_STATIC_FRONT_SHOE_PAIR.png",
+  "size": [
+   624,
+   190
+  ],
+  "fill": 0.47,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_REST_R.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_REST_L.png",
+  "size": [
+   426,
+   498
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_OPEN_R.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_OPEN_L.png",
+  "size": [
+   413,
+   498
+  ],
+  "fill": 0.59,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_WAVE_R.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_WAVE_L.png",
+  "size": [
+   413,
+   513
+  ],
+  "fill": 0.58,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_FIST_R.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_FIST_L.png",
+  "size": [
+   325,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_POINT_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_POINT_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.62,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_GRAB_R.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_GRAB_L.png",
+  "size": [
+   352,
+   440
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_THUMBS_UP_R.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_THUMBS_UP_L.png",
+  "size": [
+   306,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_PEACE_R.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_PEACE_L.png",
+  "size": [
+   323,
+   498
+  ],
+  "fill": 0.65,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_FINGER_GUN_R.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_FINGER_GUN_L.png",
+  "size": [
+   337,
+   441
+  ],
+  "fill": 0.66,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_PINCH_R.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/hands-gloves/WG_THEORY_FRONT_GLOVE_PINCH_L.png",
+  "size": [
+   343,
+   498
+  ],
+  "fill": 0.64,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/robe/WG_THEORY_FRONT_ROBE_FRONT.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/robe/WG_THEORY_FRONT_ROBE_BACK.png",
+  "size": [
+   660,
+   920
+  ],
+  "fill": 0.52,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/robe/WG_THEORY_FRONT_SLEEVE_R.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/robe/WG_THEORY_FRONT_SLEEVE_L.png",
+  "size": [
+   366,
+   566
+  ],
+  "fill": 0.57,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/feet/WG_THEORY_FRONT_SHOE_R.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/feet/WG_THEORY_FRONT_SHOE_L.png",
+  "size": [
+   300,
+   190
+  ],
+  "fill": 0.49,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/feet/WG_THEORY_FRONT_SHOE_PAIR.png",
+  "size": [
+   624,
+   190
+  ],
+  "fill": 0.47,
+  "verify": "PASS"
+ },
+ {
+  "file": "theory/eyes/WG_THEORY_FRONT_EYE_L_SHUT.png",
+  "size": [
+   47,
+   26
+  ],
+  "fill": 0.15,
+  "verify": "FAIL"
+ },
+ {
+  "file": "onyx/hair-accessories/WG_ONYX_FRONT_BELL_L_FRAGMENTS.png",
+  "size": [
+   389,
+   960
+  ],
+  "fill": 0.02,
+  "verify": "FAIL"
+ },
+ {
+  "file": "onyx/hair-accessories/WG_ONYX_FRONT_BELL_L.png",
+  "size": [
+   33,
+   43
+  ],
+  "fill": 0.32,
+  "verify": "PASS"
+ },
+ {
+  "file": "onyx/hair-accessories/WG_ONYX_FRONT_STAFF_SHAFT.png",
+  "size": [
+   44,
+   560
+  ],
+  "fill": 0.75,
+  "verify": "PASS"
+ }
+]
